@@ -1,0 +1,1628 @@
+# Index
+
+- *ℓ* <sub>2</sub> norm, 442
+- <em>ℓ<sub>∞</sub></em> norm, 442
+- <em>ℓ<sub>p</sub></em> norm, 442
+- &lt;cls> token, 221
+- 1×1 convolution, 174, 181
+- 1D convolution, 163
+- 1D convolutional network, 162–170, 182
+- 2D convolutional network, 170–174
+- 3D U-Net, 205
+- 3D convolutional network, 182
+
+- ACGAN, 288
+- action value, 377
+- activation, 35
+- activation function, 25, 38
+    - concatenated ReLU, 38
+    - ELU, 38
+    - GeLU, 38
+    - HardSwish, 38
+    - leaky ReLU, 38
+    - logistic sigmoid, 38
+    - parametric ReLU, 38
+    - ReLU, 25, 38
+    - scaled exponential linear unit, 113
+    - SiLU, 38
+    - Softplus, 38
+    - Swish, 38
+    - tanh, 38
+- activation normalization, 113
+- activation pattern, 27
+- ActNorm, 113
+- actor-critic method, 393
+- AdaDelta, 93
+- AdaGrad, 93
+- Adam, 88, 93
+    - rectified, 93
+- AdamW, 94, 155
+- adaptive kernels, 183
+- adaptive moment estimation, 93
+- adaptive training methods, 93
+- adjacency matrix, 243–245
+- adjoint graph, 260
+- advantage estimate, 391
+- advantage function, 393
+- adversarial attack, 413
+- adversarial loss, 292, 301
+- adversarial training, 149
+- affine function, 446
+- aggregated posterior, 340, 341
+- AlexNet, 174
+- algorithmic differentiation, 106
+- AMSGrad, 93
+- ancestral sampling, 459
+- argmax function, 437
+- argmin function, 437
+- artificial moral agency, 424
+    - ethical impact agent, 424
+    - explicit ethical agent, 424
+    - full ethical agent, 424
+    - implicit ethical agent, 424
+- asynchronous data parallelism, 114
+- ATARI 2600 benchmark, 386
+- atrous convolution, 181
+- attention
+    - additive, 235
+    - as routing, 235
+    - graph attention network, 258
+    - key-value, 235
+    - local, 237
+    - memory-compressed, 235
+    - memory-compresssed, 237
+    - multiplicative, 235
+    - squeeze-and-excitation network, 235
+    - synthesizer, 235
+- augmentation, 152–154, 159
+    - in graph neural networks, 264
+- autocorrelation function, 441
+- autoencoder, 344
+    - variational, 326–347
+- automatic translation, 226
+- automation bias, 429
+- automation of jobs, 13
+- autoregressive flow, 311–313, 323
+- auxiliary classifier GAN, 288
+- average pooling, 171, 181
+- aysmptotic notation, 438
+
+- backpropagation, 97–106, 113
+    - in branching graphs, 107
+    - on acyclic graph, 116
+- bagging, 146
+- Banach fixed point theorem, 314
+- baseline, 391
+- batch, 85
+- batch normalization, 192–194, 203
+    - alternatives to, 205
+    - costs and benefits, 194
+    - ghost, 203
+    - Monte Carlo, 203
+    - why it helps, 204
+- batch reinforcement learning, 394
+- batch renormalization, 203
+- Bayes’ rule, 450
+- Bayesian neural networks, 150
+- Bayesian optimization, 135
+- beam search, 224
+- behavior policy, 384
+- Bellman equations, 379
+- Bernoulli distribution, 65
+- BERT, 219–222
+- beta VAE, 342, 345
+- beta-Bernoulli bandit, 135
+- bias (component of test error), 122
+- bias and fairness, 13, 421–424
+    - fairness through unawareness, 423
+    - mitigation, 423
+    - protected attribute, 423
+    - separation, 423
+- bias parameter, 36
+- bias vector, 49
+- bias-variance trade-off, 125
+- big-O notation, 438
+- BigBird, 237
+- bijection, 439
+- binary classification, 64–66
+- binary cross-entropy loss, 66
+- binomial coefficient, 441
+- BlockDrop, 202
+- BOHB, 136
+- Boltzmann policy, 399
+- bootstrap aggregating, 146
+- BPE dropout, 234
+- byte pair encoding, 218, 234
+
+- capacity, 29, 46, 125, 134
+    - effective, 134
+    - Rademacher complexity, 134
+    - Vapnik-Chervonenkis dimension, 134
+- capsule network, 235
+- cascaded diffusion model, 367, 369
+- categorical distribution, 67
+- channel, 165
+- channel-separate convolution, 181
+- chatbot, 398
+    - ChatGPT, 398
+    - InstructGPT, 398
+- classical regime, 129
+- classification
+    - binary, 2, 64–66
+    - ImageNet, 174–176, 181
+    - multiclass, 2, 67–69
+    - text, 221
+- classifier guidance, 364, 370
+- classifier-free guidance, 365
+- CLIP, 238
+- cls token, 221
+- Cluster GCN, 264
+- CNN, *see* convolutional network
+- colorization, 291
+- column space, 443
+- computer vision
+    - image classification, 174
+    - object detection, 177
+    - semantic segmentation, 178
+- concave function, 440
+- concentration of power, 430
+- concept shift, 135
+- conditional GAN, 288, 300
+- conditional generation, 7, 288, 290, 370
+- conditional probability, 449
+- conditional VAE, 344
+- continuous distribution, 448
+- contraction mapping, 314
+- control network, 370
+- convex function, 80, 91
+- convex region, 440
+- convolution
+    - 1 × 1, 174, 181
+    - 1D, 163
+    - adaptive, 183
+    - atrous, 181
+    - channel, 165
+    - depthwise, 181
+    - dilated, 164, 181
+    - feature map, 165
+    - fractionally strided, 278
+    - gated, 181
+    - grouped, 181
+    - guided, 183
+    - kernel, 163
+    - padding, 164
+    - partial, 181
+    - separable, 181
+    - stride, 164
+    - transposed, 172, 181
+    - valid, 164
+- convolutional layer, 161, 165
+- convolutional network, 161–185
+    - 1D, 162–170, 182
+    - 2D, 170–174
+    - 3D, 182
+    - AlexNet, 174
+    - changing number of channels, 174
+    - downsampling, 171
+    - early applications, 180
+    - Geodesic CNN, 265
+    - GoogLeNet, 181
+    - inductive bias, 170
+    - LeNet, 180
+    - network-in-network, 181
+    - upsampling, 172
+    - VGG, 176
+    - visualizing, 184
+- ConvolutionOrthogonal initializer, 183
+- cost function, *see* loss function
+- coupling flow, 310–311, 323
+- coupling function, 322
+- covariance, 454
+- covariance matrix, 454, 456
+    - diagonal, 456
+    - full, 456
+    - spherical, 456
+- covariant function, 162
+- covariate shift, 135
+- cross-attention, 227
+- cross-covariance image transformers, 238
+- cross-entropy, 71–72
+- cross-validation, 134
+- Crossformer, 238
+- curse of dimensionality, 129, 135
+- cutout, 158, 183
+- CycleGAN, 292–295
+
+- DALL · E-2, 11, 370
+- data
+    - structured, 17
+    - tabular, 17
+    - training set, 118
+- data augmentation, 152–154, 159
+- data drift, 135
+    - concept shift, 135
+    - covariate shift, 135
+    - prior shift, 135
+- data parallelism
+    - asynchronous, 114
+    - synchronous, 114
+- data privacy, 428
+- dataset
+    - ImageNet, 174
+    - MNIST, 291
+    - MNIST-1D, 118
+- DaViT, 232, 238
+- DCGAN, 278
+- DDIM, 370
+- deadly triad issue, 396
+- decision transformer, 395
+- decoder
+    - convolutional network, 179
+    - diffusion model, 348
+    - transformer, 222–227
+    - VAE, 337
+- decoding algorithm, 234
+- deep convolutional GAN, 278
+- deep dueling network, 397
+- deep neural network, 41–55
+    - matrix notation, 49
+    - necessity of, 417–418
+    - number of linear regions, 50, 52
+    - vs. shallow, 49–51
+- deep Q-network, 385–387, 396
+- DeepSets, 263
+- degree matrix, 257
+- denoising diffusion implicit model, 364, 370
+- DenseNet, 195, 205
+- depth efficiency, 50, 53
+- depth of neural network, 46
+- depthwise convolution, 181
+- design justice, 433
+- determinant, 444
+- diagonal covariance matrix, 456
+- diagonal enhancement, 257
+- diagonal matrix, 445
+- diffeomorphism, 439
+- differentiation
+    - forward mode, 117
+    - reverse mode, 116
+- DiffPool, 265
+- diffusion model, 367, 348–372
+    - applications, 369
+    - cascaded, 369
+    - classifier guidance, 364, 370
+    - classifier-free guidance, 365
+    - computing likelihood, 369
+    - conditional distribution, 353–355
+    - control network, 370
+    - DALL · E-2, 370
+    - DDIM, 370
+    - decoder, 348, 355–356
+    - denoising diffusion implicit model, 364
+    - encoder, 348–355
+    - evidence lower bound, 356–358
+    - forward process, 349–355
+    - generating images, 362
+    - GLIDE, 370
+    - image generation, 367
+    - Imagen, 370
+    - implementation, 362–367
+    - improving quality, 369
+    - improving speed, 363, 369
+    - kernel, 350–352
+    - loss function, 358–359
+    - marginal distribution, 352–353
+    - noise conditioning augmentation, 369
+    - noise schedule, 349
+    - probability flow ODE, 370
+    - relation to other models, 371
+    - reparameterization, 360–362
+    - reverse process, 355–356
+    - text-to-image, 370
+    - training, 356–360
+    - update, 349
+    - vs. other generative models, 369
+- dilated convolution, 164, 181
+- dilation rate, 165
+- Dirac delta function, 440
+- discount factor, 374
+- discrete distribution, 448
+- discriminative model, 23
+- discriminator, 275
+- disentangled latent space, 270
+- disentanglement, 341, 345
+- distance between distributions, 459–461
+- distance between normal distributions, 461
+- distillation, 415, 418
+- distributed training, 114
+    - data parallelism
+        - asynchronous, 114
+        - synchronous, 114
+    - pipeline model parallelism, 114
+    - tensor model parallelism, 114
+- distribution
+    - Bernoulli, 65
+    - categorical, 67
+    - mixture of Gaussians, 75, 327
+    - multivariate normal, 456
+    - normal, 61
+    - Poisson, 76
+    - univariate normal, 456
+    - von Mises, 74
+- divergence
+    - Jensen-Shannon, 460
+    - Kullback-Leibler, 71, 460
+- diversity, 433
+- dot product, 443
+- dot-product self-attention, 208–215
+    - key, 210
+    - matrix representation, 212
+    - query, 210
+    - scaled, 214
+    - value, 208
+- double descent, 127, 134, 412
+    - epoch-wise, 134
+- double DQN, 387
+- double Q-learning, 387
+- downsample, 171
+- DropConnect, 265
+- DropEdge, 264
+- dropout, 147
+    - cutout, 158, 183
+    - in max pooling layer, 183
+    - Monte Carlo, 158
+    - recurrent, 158
+    - spatial, 158, 183
+- dual attention vision transformer, 232, 238
+- dual-primal graph CNN, 264
+- dying ReLU problem, 38
+- dynamic programming method, 382
+
+- early stopping, 145, 157
+- edge, 240
+    - directed, 241
+    - embedding, 243
+    - undirected, 241
+- edge graph, 260
+- effective model capacity, 134
+- eigenspectrum, 444
+- eigenvalue, 444
+- elastic net penalty, 156
+- ELBO, *see* evidence lower bound
+- elementwise flow, 309–310, 322
+- ELIZA effect, 428
+- ELU, 38
+- EM algorithm, 346
+- embedding, 218
+- employment, 429
+- encoder, 179
+    - convolutional network, 179
+    - diffusion model, 348
+    - transformer, 219–222
+    - VAE, 337
+- encoder-decoder network, 179
+- encoder-decoder self-attention, 227
+- encoder-decoder transformer, 226
+- ensemble, 145, 157, 158
+    - fast geometric, 158
+    - snapshot, 158
+    - stochastic weight averaging, 158
+- entropy SGD, 158
+- environmental impact, 429
+- episode, 383
+- epoch, 85
+- epsilon-greedy policy, 384
+- equivariance, 162
+    - group, 182
+    - permutation, 239
+    - rotation, 182
+    - translation, 182
+- ethical impact agent, 424
+- ethics, 12–14, 420–435
+    - artificial moral agency, 424
+        - ethical impact agent, 424
+        - explicit ethical agent, 424
+        - full ethical agent, 424
+        - implicit ethical agent, 424
+    - automation bias, 429
+    - automation of jobs, 13
+    - bias and fairness, 13, 421–424
+        - fairness through unawareness, 423
+        - mitigation, 423
+        - protected attribute, 423
+        - separation, 423
+    - case study, 430
+    - concentration of power, 430
+    - diversity, 433
+    - employment, 429
+    - environmental impact, 429
+    - existential risk, 14
+    - explainability, 13, 425–426
+        - LIME, 426
+    - intellectual property, 428
+    - misuse
+        - militarization, 13
+    - misuse of AI, 426
+        - data privacy, 428
+        - face recognition, 426
+        - fraud, 427
+        - militarization, 427
+        - political interference, 427
+    - moral deskilling, 429
+    - scientific communication, 432
+    - transparency, 424–425
+        - functional, 425
+        - run, 425
+        - structural, 425
+    - value alignment, 420–426
+        - inner alignment problem, 421
+        - outer alignment problem, 421
+        - principal agent problem, 421
+    - value-free ideal of science, 431
+- Euclidean norm, 442
+- evidence, 451
+- evidence lower bound, 330–335
+    - properties, 333
+    - reformulation, 333
+    - tightness of bound, 333
+- existential risk, 14
+- expectation, 452–455
+    - rules for manipulating, 452
+- expectation maximization, 346
+- experience replay, 386
+- explainability, 13, 425–426
+    - LIME, 426
+- explicit ethical agent, 424
+- exploding gradient problem, 108
+    - in residual networks, 192
+- exploration-exploitation trade-off, 373
+- exponential function, 440
+- extended transformer construction, 237
+
+- face recognition, 426
+- factor analysis, 344
+- factor VAE, 346
+- fairness, *see* bias
+- fairness through unawareness, 423
+- fast geometric ensembles, 158
+- feature map, 165
+- feature pyramid network, 183
+- feed-forward network, 35
+- few-shot learning, 224, 225
+- filter, 163
+- fine-tuning, 151, 152
+- fitted Q-learning, 384
+- fitting, *see* training
+- Fixup, 205
+- flatness of minimum, 411
+- flooding, 159
+- focal loss, 73
+- forward-mode differentiation, 117
+- Fréchet distance, 461
+    - between normals, 461
+- Fréchet inception distance, 272
+- fractionally strided convolution, 278
+- fraud, 427
+- Frobenius norm, 442
+    - regularization, 140, 155
+- full covariance matrix, 456
+- full ethical agent, 424
+- full-batch gradient descent, 85
+- fully connected, 36
+- function, 437, 439
+    - bijection, 439
+    - diffeomorphism, 439
+    - exponential, 440
+    - gamma, 440
+    - injection, 439
+    - logarithm, 440
+    - surjection, 439
+- functional transparency, 425
+
+- Gabor model, 80
+- gamma function, 440
+- GAN, *see* generative adversarial network
+- gated convolution, 181
+- gated multi-layer perceptron, 235
+- Gaussian distribution, *see* normal distribution
+- GeLU, 38
+- generalization, 118, 402
+    - factors that determine, 410–414
+- generative adversarial network, 275–302
+    - ACGAN, 288
+    - adversarial loss, 292
+    - conditional, 288, 300
+    - conditional generation, 288–290
+    - CycleGAN, 292–295
+    - DCGAN, 278
+    - difficulty of training, 279
+    - discriminator, 275
+    - editing images with, 301
+    - generator, 275
+    - image translation, 290–295
+    - InfoGAN, 290
+    - inverting, 301
+    - least squares, 299
+    - loss function, 276, 299
+    - mini-batch discrimination, 288, 300
+    - mode collapse, 279, 300
+    - mode dropping, 279
+    - multiple scales, 300
+    - PatchGAN, 291
+    - Pix2Pix, 291
+    - progressive growing, 286, 300
+    - SRGAN, 292
+    - StyleGAN, 295–297, 300
+    - tricks for training, 299
+    - truncation trick, 288
+    - VEEGAN, 300
+    - Wasserstein, 280–285, 299
+        - gradient penalty, 285
+        - weight clipping, 285
+- generative model, 7, 23, 223, 269
+    - desirable properties, 269
+    - quantifying performance, 271
+- generator, 275
+- geodesic CNN, 265
+- geometric graph
+    - example, 241
+    - geodesic CNN, 265
+    - MoNet, 265
+- ghost batch normalization, 203
+- GLIDE, 370
+- global minimum, 81
+- Glorot initialization, 113
+- GLOW, 318–320, 323
+- Goldilocks zone, 410, 412
+- GoogLeNet, 181
+- GPT3, 222–227
+    - decoding, 223
+    - few-shot learning, 224
+- GPU, 107
+- gradient checkpointing, 114
+- gradient descent, 77–78, 91
+- GradInit, 113
+- graph
+    - adjacency matrix, 243–245
+    - adjoint, 260
+    - edge, 240, 260
+        - directed, 241
+        - embedding, 243
+        - undirected, 241
+    - examples, 240
+    - expansion problem, 254
+    - geometric, 241
+    - heterogenous, 241
+    - hierarchical, 241
+    - knowledge, 241
+    - line, 260
+    - max pooling aggregation, 258
+    - neighborhood sampling, 254
+    - node, 240
+        - embedding, 243, 244
+    - partitioning, 254
+    - real world, 240
+    - tasks, 246
+    - types, 241
+- graph attention network, 258, 263
+- graph isomorphism network, 264
+- graph Laplacian, 262
+- graph neural network, 240–267
+    - augmentation, 264
+    - batches, 264
+    - dual-primal graph CNN, 264
+    - graph attention network, 258
+    - GraphSAGE, 262
+    - higher-order convolutional layer, 263
+    - MixHop, 263
+    - MoNet, 262
+    - normalization, 265
+    - over-smoothing, 265
+    - pooling, 265
+    - regularization, 264
+    - residual connection, 263, 266
+    - spectral methods, 262
+    - suspended animation, 265–266
+- graphics processing unit, 107
+- GraphNorm, 265
+- GraphSAGE, 262
+- GraphSAINT, 264
+- GResNet, 263
+- grokking, 412
+- group normalization, 203
+- grouped convolution, 181
+- guided convolution, 183
+
+- HardSwish, 38
+- He initialization, 110, 113
+- Heaviside function, 104
+- heteroscedastic regression, 64, 73
+- hidden layer, 35
+- hidden unit, 27, 35
+- hidden variable, *see* latent variable
+- hierarchical graph, 241
+- highway network, 202
+- Hogwild!, 114
+- homoscedastic regression, 64
+- hourglass network, 179, 197, 205
+    - stacked, 198
+- Hutchinson trace estimator, 316
+- hyperband, 136
+- hypernetwork, 235
+- hyperparameter, 46
+    - model, 46
+    - training algorithm, 91
+- hyperparameter search, 132, 133, 135
+    - Bayesian optimization, 135
+    - beta-Bernoulli bandit, 135
+    - BOHB, 136
+    - hyperband, 136
+    - random sampling, 135
+    - SMAC, 136
+    - Tree-Parzen estimators, 136
+
+- i.i.d., *see* independent and identically distributed
+- identity matrix, 445
+- image interpolation, 11
+- image translation, 290–295, 301
+- ImageGPT, 229
+- Imagen, 370
+- ImageNet classification, 174–176, 181
+- implicit ethical agent, 424
+- implicit regularization, 144, 156–157
+- importance sampling, 339
+- inception block, 181
+- inception score, 271
+- independence, 451
+- independent and identically distributed, 58
+- inductive bias, 129
+    - convolutional, 170
+    - relational, 248
+- inductive model, 252
+- inference, 17
+- infinitesimal flows, 324
+- InfoGAN, 290
+- information preference problem, 345
+- initialization, 107–111
+    - ActNorm, 113
+    - convolutional layers, 183
+    - ConvolutionOrthogonal, 183
+    - Fixup, 205
+    - Glorot, 113
+    - GradInit, 113
+    - He, 113
+    - layer-sequential unit variance, 113
+    - LeCun, 113
+    - SkipInit, 205
+    - TFixup, 237
+    - Xavier, 113
+- injection, 439
+- inner alignment problem, 421
+- inpainting, 8
+- instance normalization, 203
+- InstructGPT, 398
+- intellectual property, 428
+- internal covariate shift, 203
+- interpretability, *see* explainability
+- intersectionality, 423
+- invariance, 161
+    - permutation, 162, 213, 249
+    - rotation, 182
+    - scale, 182
+    - translation, 182
+- inverse autoregressive flow, 313
+- inverse of a matrix, 443
+- invertible layer, 308
+    - autoregressive flow, 311–313, 323
+    - coupling flow, 310–311
+    - elementwise flow, 309–310
+    - linear flow, 308–309
+    - residual flow, 313–316, 323
+- iResNet, 314–316, 323
+- iRevNet, 313–314, 323
+
+- Jacobian, 447
+- Janossy pooling, 263
+- Jensen's inequality, 330
+- Jensen-Shannon divergence, 460
+- joint probability, 448
+
+- k-fold cross-validation, 134
+- k-hop neighborhood, 254
+- kernel, 163
+    - size, 163
+- key, 210
+- Kipf normalization, 258, 262
+- KL divergence, *see* Kullback-Leibler divergence
+- knowledge distillation, 415, 418
+- knowledge graph, 241
+- Kullback-Leibler divergence, 71, 460
+    - between normals, 461
+
+- L <em><sub>k</sub></em> pooling, 181
+- L-infinity norm, 442
+- L0 regularization, 155
+- L1 regularization, 156
+- L2 norm, 442
+- L2 regularization, 140
+- label, 64
+- label smoothing, 149, 158
+- language model, 222, 234
+    - few-shot learning, 224
+    - GPT3, 222–227
+- large language model, 224, 234
+- LASSO, 155, 156
+- latent space disentangled, 270
+- latent variable, 7, 268
+- latent variable model, 326
+    - mixture of Gaussians, 327
+    - nonlinear, 327
+- layer, 35
+    - convolutional, 161, 165
+    - hidden, 35
+    - input, 35
+    - invertible, 308
+        - autoregressive flow, 311–313
+        - coupling flow, 310–311
+        - elementwise flow, 309–310
+        - linear flow, 308–309
+        - residual flow, 313–316, 323
+    - output, 35
+    - residual, 189
+- layer normalization, 203
+- layer-sequential unit variance initialization, 113
+- layer-wise DropEdge, 264
+- leaky ReLU, 38
+- learning, 18
+- learning rate, 78
+    - schedule, 86
+    - warmup, 93
+- learning to rank, 73
+- least squares GAN, 299
+- least squares loss, 19, 62
+- LeCun initialization, 113
+- LeNet, 180
+- likelihood, 58, 450, 451
+- likelihood ratio identity, 389
+- LIME, 426
+- line graph, 260
+- line search, 92
+- linear algebra, 446
+- linear flow, 308–309, 322
+- linear function, 27, 446
+- linear programming, 284
+- linear regression, 18
+- LinFormer, 237
+- Lipschitz constant, 439
+- local attention, 237
+- local minimum, 81
+- in real loss functions, 408
+- log-likelihood, 59
+- logarithm, 440
+- logistic regression, 94
+- logistic sigmoid, 66
+- loss, 19–21
+    - adversarial, 292
+    - perceptual, 292
+    - VGG, 292
+- loss function, 21, 56–76
+    - binary cross-entropy, 66
+    - convex, 80
+    - cross-entropy, 71–72
+    - focal, 73
+    - global minimum, 81
+    - least squares, 19, 62
+    - local minimum, 81
+    - multiclass cross-entropy, 69
+    - negative log-likelihood, 60
+    - non-convex, 80
+    - pinball, 73
+    - properties of, 406–410
+    - quantile, 73
+    - ranking, 73
+    - recipe for computing, 60
+    - saddle point, 81
+    - vs. cost function, 23
+    - vs. objective function, 23
+    - lottery ticket, 406
+- lottery ticket, 415
+- lower triangular matrix, 445
+- LP norm, 442
+
+- manifold, 273
+- manifold precision/recall, 273
+- marginalization, 449
+- Markov chain, 350
+- Markov decision process, 377
+- Markov process, 373
+- Markov reward process, 373
+- masked autoregressive flow, 312
+- masked self-attention, 223
+- matrix, 436, 442
+    - calculus, 447
+    - column space, 443
+    - determinant, 444
+    - eigenvalue, 444
+    - inverse, 443
+    - Jacobian, 447
+    - permutation, 245
+    - product, 443
+    - singular, 443
+    - special types, 445
+        - diagonal, 445
+        - identity, 445
+        - lower triangular, 445
+        - orthogonal, 446
+        - permutation, 446
+        - upper triangular, 445
+    - trace, 444
+    - transpose, 442
+- max function, 437
+- max pooling, 171, 181
+- max pooling aggregation, 258
+- max unpooling, 172, 181
+- MaxBlurPool, 182
+- maximum likelihood, 56–59
+- mean, 454
+- mean pooling, 171, 246
+- measuring performance, 118–137
+- median estimation, 73
+- memory-compressed attention, 237
+- micro-batching, 114
+- militarization, 427
+- min function, 437
+- mini-batch, 85
+    - discrimination, 288, 300
+- minimax game, 277
+- minimum, 81
+    - connections between, 407
+    - family of, 407
+    - global, 81
+    - local, 81
+    - route to, 407
+- misuse, 426
+    - data privacy, 428
+    - face recognition, 426
+    - fraud, 427
+    - militarization, 427
+    - political interference, 427
+- MixHop, 263
+- mixture density network, 74
+- mixture model network, 262, 265
+- mixture of Gaussians, 75, 327
+- MLP, 35
+- MNIST, 291
+- MNIST-1D, 118
+- mode collapse, 279, 300
+- mode dropping, 279
+- model, 17
+    - capacity, 134
+        - effective, 134
+            - representational, 134
+    - inductive, 252
+    - machine learning, 4
+    - parameter, 18
+    - testing, 22
+    - transductive, 252
+- modern regime, 129
+- momentum, 86, 92
+    - Nesterov, 86, 92
+- MoNet, 262, 265
+- Monte Carlo batch normalization, 203
+- Monte Carlo dropout, 158
+- Monte Carlo method, 381, 383
+- moral deskilling, 429
+- multi-head self-attention, 214
+- multi-layer perceptron, 35
+- multi-scale flow, 316–317
+- multi-scale vision transformer, 230, 238
+- multi-task learning, 151
+- multiclass classification, 67–69
+- multiclass cross-entropy loss, 69
+- multigraph, 241
+- multivariate normal, 456
+- multivariate regression, 69
+- MViT, 238
+
+- NAdam, 92
+- named entity recognition, 221
+- Nash equilibrium, 277
+- natural language processing, 207, 216
+    - automatic translation, 226
+    - benchmarks, 234
+    - BERT, 219–222
+    - embedding, 218
+    - GPT3, 222–227
+    - named entity recognition, 221
+    - question answering, 222
+    - sentiment analysis, 221
+    - tasks, 232
+    - text classification, 221
+    - tokenization, 218
+- natural policy gradients, 397
+- negative log-likelihood, 60
+- neighborhood sampling, 254
+- Nesterov accelerated momentum, 86, 92
+- network, *see* neural network
+- network dissection, 184
+- network inversion, 184
+- network-in-network, 181
+- neural architecture search, 132
+- neural network
+    - shallow, 25–40
+    - bias, 36
+    - capacity, 29, 46
+    - capsule, 235
+    - composing, 41
+    - convolutional, 161–185
+    - deep, 41–55
+    - deep vs. shallow, 49–51
+    - depth, 46
+    - depth efficiency, 50, 53
+    - encoder-decoder, 179
+    - feed-forward, 35
+    - fully connected, 36
+    - graph, 240–267
+    - highway, 202
+    - history, 37
+    - hourglass, 179, 197
+    - hyperparameter, 46
+    - layer, 35
+    - matrix notation, 49
+    - recurrent, 233
+    - residual, 186, 206
+    - stacked hourglass, 198
+    - transformer, 207–239
+    - U-Net, 197
+    - weights, 36
+    - width, 46
+    - width efficiency, 53
+- neural ODE, 202
+- neuron, *see* hidden unit
+- Newton method, 92
+- NLP, *see* natural language processing
+- node, 240
+    - embedding, 243, 244
+- noise, 122
+    - adding to inputs, 149
+    - adding to weights, 149
+- noise conditioning augmentation, 369
+- noise schedule, 349
+- noisy deep Q-network, 397
+- non-convex function, 80
+- non-negative homogeneity, 39
+- nonlinear function, 27
+- nonlinear latent variable model, 327
+- norm
+    - <em>ℓ<sub>p</sub></em> , 442
+    - Euclidean, 442
+    - spectral, 442
+    - vector, 442
+- norm of weights, 412
+- normal distribution, 61, 456–458
+    - change of variable, 458
+    - distance between, 461
+    - Frećhet distance between, 461
+    - KL divergence between, 461
+    - multivariate, 456
+    - product of two normals, 458
+    - sampling, 459
+    - standard, 456
+    - univariate, 456
+    - Wasserstein distance between, 461
+- normalization
+    - batch, 192–194
+        - Monte Carlo, 203
+    - batch renormalization, 203
+    - ghost batch, 203
+    - group, 203
+    - in graph neural networks, 265
+    - instance, 203
+    - Kipf, 258, 262
+    - layer, 203
+- normalizing flows, 303–325
+    - applications, 322
+    - autoregressive, 311–313, 323
+    - coupling, 323
+    - coupling flow, 310–311
+    - coupling functions, 322
+    - elementwise, 309–310, 322
+    - generative direction, 305
+    - GLOW, 318–320, 323
+    - in variational inference, 320
+    - infinitesimal, 324
+    - inverse autoregressive, 313
+    - linear, 308–309, 322
+    - masked autoregressive, 312
+    - multi-scale, 316–317
+    - normalizing direction, 305
+    - planar, 322
+    - radial, 322
+    - residual, 313–316, 323
+        - iResNet, 314–316
+        - iRevNet, 313–314
+    - universality, 324
+- notation, 436–438
+- nullspace, 443
+- number set, 436
+
+- object detection, 177, 183
+    - feature pyramid network, 183
+    - proposal based, 183
+    - proposal free, 184
+    - R-CNN, 183
+    - YOLO, 177, 184
+- objective function, *see* loss function
+- off-policy method, 384
+- offline reinforcement learning, 394
+- on-policy method, 384
+- one-hot vector, 218, 245
+- opacity, *see* transparency
+- optimization
+    - AdaDelta, 93
+    - AdaGrad, 93
+    - Adam, 93
+    - AdamW, 94
+    - algorithm, 77
+    - AMSGrad, 93
+    - gradient descent, 91
+    - learning rate
+        - warmup, 93
+    - line search, 92
+    - NAdam, 92
+    - Newton method, 92
+    - objective function, 91
+    - RAdam, 93
+    - RMSProp, 93
+    - SGD, 91
+    - stochastic variance reduced descent, 91
+    - YOGI, 93
+- orthogonal matrix, 446
+- outer alignment problem, 421
+- output function, *see* loss function
+- over-smoothing, 265
+- overfitting, 22, 125
+- overparameterization, 404, 414
+
+- padding, 164
+- PairNorm, 265
+- parameter, 18, 436
+- parameteric ReLU, 38
+- partial convolution, 181
+- partially observable MDP, 377
+- PatchGAN, 291
+- PCA, 344
+- perceptron, 37
+- perceptual loss, 292
+- performance, 118–137
+- Performer, 237
+- permutation invariance, 162, 213, 249
+- permutation matrix, 245, 446
+- pinball loss, 73
+- pipeline model parallelism, 114
+- pivotal tuning, 301
+- Pix2Pix, 291
+- PixelShuffle, 182
+- PixelVAE, 344
+- planar flow, 322
+- Poisson distribution, 76
+- policy, 377
+    - behavior, 384
+    - Boltzmann, 399
+    - epsilon-greedy, 384
+    - target, 384
+- policy gradient method, 388
+    - PPO, 397
+    - REINFORCE, 391
+    - TRPO, 397
+- policy network, 12
+- political interference, 427
+- POMDP, 377
+- pooling
+    - <em>ℓ<sub>k</sub></em> , 181
+    - average, 181
+    - in graph neural networks, 265
+    - Janossy, 263
+    - max, 181
+    - max-blur, 181
+- positional encoding, 213, 236
+- posterior, 451
+- posterior collapse, 345
+- PPO, 397
+- pre-activation, 35
+- pre-activation residual block, 201
+- pre-training, 151
+    - transformer encoder, 219
+- precision, 273
+- principal agent problem, 421
+- prior, 139, 140, 451
+- prior shift, 135
+- prioritized experience replay, 396
+- probabilistic generative model, 269
+- probabilistic PCA, 344
+- probability, 448–461
+    - Bayes’ rule, 450
+    - conditional, 449
+    - density function, 448
+    - distribution, 437, 448
+        - Bernoulli, 65
+        - categorical, 67
+        - continuous, 448
+        - discrete, 448
+        - distance between, 459–461
+        - mixture of Gaussians, 327
+        - multivariate normal, 456
+        - normal, 456–458
+        - Poisson, 76
+        - sampling from, 459
+        - univariate normal, 61, 456
+        - von Mises, 74
+    - joint, 448
+    - marginalization, 449
+    - notation, 437
+    - random variable, 448
+- probability flow ODE, 370
+- progressive growing, 286, 300
+- protected attribute, 423
+- proximal policy optimization, 397
+- pruning, 414
+- pyramid vision transformer, 238
+- PyTorch, 106
+
+- Q-learning, 384
+    - deep, 385–387
+    - double, 387
+    - double deep, 387
+    - fitted, 384
+    - noisy deep Q-network, 397
+- quantile loss, 73
+- quantile regression, 73
+- query, 210
+- question answering, 222
+
+- R-CNN, 183
+- Rademacher complexity, 134
+- radial flow, 322
+- Rainbow, 397
+- random synthesizer, 235
+- random variable, 448
+- RandomDrop, 202
+- ranking, 73
+- recall, 273
+- receptive field, 167
+    - in graph neural networks, 254
+- reconstruction loss, 334
+- rectified Adam, 93
+- rectified linear unit, 25
+    - derivative of, 104
+    - dying ReLU problem, 38
+    - non-negative homogeneity, 39
+- recurrent dropout, 158
+- recurrent neural network, 233
+- regression, 2
+    - heteroscedastic, 73
+    - multivariate, 2, 69
+    - quantile, 73
+    - robust, 73
+    - univariate, 61
+- regularization, 131, 138–160
+    - AdamW, 155
+    - adding noise, 158
+    - adding noise to inputs, 149
+    - adding noise to weights, 149
+    - adversarial training, 149
+    - augmentation, 152–154
+    - bagging, 146
+    - Bayesian approaches, 150
+    - data augmentation, 159
+    - DropConnect, 265
+    - DropEdge, 264
+    - dropout, 147
+    - early stopping, 145, 157
+    - elastic net, 156
+    - ensemble, 145, 157
+    - flooding, 159
+    - Frobenius norm, 140, 155
+    - implicit, 141, 144, 156–157
+    - in graph neural networks, 264
+    - L0, 155
+    - L1, 156
+    - L2, 140
+    - label smoothing, 149, 158
+    - LASSO, 156
+    - multi-task learning, 151
+    - probabilistic interpretation, 139
+    - RandomDrop, 202
+    - ResDrop, 202
+    - ridge regression, 140
+    - self-supervised learning, 159
+    - shake drop, 203
+    - shake-shake, 203
+    - stochastic depth, 202
+    - Tikhonov, 140
+    - transfer learning, 151, 159
+    - weight decay, 140
+    - vs. L2, 155
+- REINFORCE, 391
+- reinforcement learning, 373–400
+    - action value, 377
+    - advantage function, 393
+    - baseline, 391
+    - batch, 394
+    - Bellman equations, 379
+    - classical, 396
+    - deadly triad issue, 396
+    - deep dueling network, 397
+    - discount factor, 374
+    - dynamic programming methods, 382
+    - episode, 381, 383
+    - experience replay, 386
+    - exploration-exploitation trade-off, 373
+    - for combinatorial optimization, 396
+    - introduction, 11–12
+    - Markov decision process, 377
+    - Monte Carlo method, 381, 383
+    - natural policy gradients, 397
+    - offline, 394
+    - policy, 377
+        - behavior, 384
+        - Boltzmann, 399
+        - epsilon-greedy, 384
+        - optimal, 378
+        - target, 384
+    - policy gradient method, 388
+        - PPO, 397
+        - REINFORCE, 391
+        - TRPO, 397
+    - policy network, 12
+    - POMDP, 377
+    - prioritized experience replay, 396
+    - Q-learning, 384
+        - deep Q-network, 385–387, 396
+        - double DQN, 387
+        - double Q-learning, 387
+        - fitted, 384
+        - noisy deep Q-network, 397
+    - Rainbow, 397
+    - return, 374
+    - reward, 374
+    - rollout, 381
+    - SARSA, 384
+    - state value, 377
+    - state-action value function, 378
+    - state-value function, 378
+    - tabular, 381–384
+    - temporal difference method, 384
+    - trajectory, 381
+    - value, 374
+    - with human feedback, 398
+- relational inductive bias, 248
+- ReLU, *see* rectified linear unit
+- reparameterization trick, 338, 346
+- representational capacity, 134
+- ResDrop, 202
+- residual block, 189
+    - order of operations, 191
+- residual connection, 189
+    - in graph neural networks, 263, 266
+    - why improves performance, 202
+- residual flow, 313–316, 323
+    - iResNet, 314–316
+    - iRevNet, 313–314
+- residual network, 186–206
+    - as ensemble, 202
+    - performance, 198
+    - stable ResNet, 205
+    - unraveling, 189
+- ResNet v1, 201
+- ResNet v2, 201
+- ResNet-200, 195
+- ResNeXt, 202
+- resynthesis, 341
+- return, 374
+- reverse-mode differentiation, 116
+- reward, 374
+- ridge regression, 140
+- RL, *see* reinforcement learning
+- RMSProp, 93
+- RNN, 233
+- robust regression, 73
+- rollout, 381
+- rotation equivariance, 182
+- rotation invariance, 182
+- run transparency, 425
+
+- saddle point, 81, 83, 91
+- sampling, 459
+    - ancestral, 459
+    - from multivariate normal, 459
+- SARSA, 384
+- scalar, 436
+- scale invariance, 182
+- scaled dot-product self-attention, 214
+- scaled exponential linear unit, 113
+- scientific communication, 432
+- segmentation, 178
+    - U-Net, 199
+- self-attention, 208–215
+    - as routing, 235
+    - encoder-decoder, 227
+    - key, 210
+    - masked, 223
+    - matrix representation, 212
+    - multi-head, 214
+    - positional encoding, 213
+    - query, 210
+    - scaled dot-product, 214
+    - value, 208
+- self-supervised learning, 152, 159
+    - contrastive, 152
+    - generative, 152
+- SeLU, 113
+- semantic segmentation, 178, 184
+- semi-supervised learning, 252
+- SentencePiece, 234
+- sentiment analysis, 221
+- separable convolution, 181
+- separation, 423
+- sequence-to-sequence task, 226
+- sequential model-based configuration, 136
+- set, 436
+- SGD, *see* stochastic gradient descent
+- shake-drop, 203
+- shake-shake, 203
+- shallow neural network, 25–40, 41
+- shattered gradients, 187
+- SiLU, 38
+- singular matrix, 443
+- skip connection, *see* residual connection
+- SkipInit, 205
+- Slerp, 341
+- SMAC, 136
+- snapshot ensembles, 158
+- softmax, 68
+- Softplus, 38
+- sparsity, 155
+- spatial dropout, 183
+- spectral norm, 442
+- spherical covariance matrix, 456
+- spherical linear interpolation, 341
+- SquAD question answering task, 222
+- squeeze-and-excitation network, 235
+- SRGAN, 292
+- Stable Diffusion, 369
+- stable ResNet, 205
+- stacked hourglass network, 198, 205
+- stacking, 157
+- standard deviation, 454
+- standard normal distribution, 456
+- standardization, 455
+- standpoint epistemology, 433
+- state value, 377
+- state-action value function, 378
+- state-value function, 378
+- Stirling's formula, 440
+- stochastic depth, 202
+- stochastic gradient descent, 83–86, 91, 403
+- full batch, 85
+- properties, 85
+- stochastic variance reduced descent, 91
+- stochastic weight averaging, 158
+- stride, 164
+- structural transparency, 425
+- structured data, 17
+- StyleGAN, 295–297, 300
+- sub-word tokenizer, 218
+- subspace, 443
+- super-resolution, 292
+- supervised learning, 1–7, 17–24
+- surjection, 439
+- suspended animation, 265–266
+- SWATS, 94
+- SWin transformer, 230, 238
+    - v2, 238
+- Swish, 38
+- synchronous data parallelism, 114
+- synthesizer, 235
+    - random, 235
+
+- tabular data, 2, 17
+- tabular reinforcement learning, 381–384
+- target policy, 384
+- teacher forcing, 234
+- technochauvanism, 433
+- technological unemployment, 429
+- temporal difference method, 381, 384
+- tensor, 107, 436, 442
+- tensor model parallelism, 114
+- TensorFlow, 106
+- test data, 22
+- test error bias, 122
+    - double descent, 127
+    - noise, 122
+    - variance, 122
+- test set, 118
+- text classification, 221
+- text synthesis, 8, 224–225
+    - conditional, 9
+- text-to-image, 367, 370
+- TFixup, 237
+- Tikhonov regularization, 140
+- tokenization, 218, 234
+    - BPE dropout, 234
+    - Byte pair encoding, 234
+    - SentencePiece, 234
+    - sub-word, 218
+    - WordPiece, 234
+- top-k sampling, 224
+- total correlation VAE, 345
+- trace, 444
+    - Hutchinson estimator, 316
+- training, 5, 18, 77–117
+    - batch, 85
+    - epoch, 85
+    - error, 19
+    - factors that determine success, 402–406
+    - gradient checkpointing, 114
+    - micro-batching, 114
+    - reducing memory requirements, 114
+    - stochastic gradient descent, 83–86
+    - tractability, 401
+- trajectory, 381
+- transductive model, 252
+- transfer learning, 151, 159, 219
+    - fine-tuning, 151
+    - pre-training, 151
+- transformer, 207–239
+    - applications, 233
+    - applied to images, 228–232
+    - BERT, 219–222
+    - BigBird, 237
+    - CLIP, 238
+    - combined with CNNs, 238
+    - combining images and text, 238
+    - cross covariance image transformer, 238
+    - Crossformer, 238
+    - DaViT, 232, 238
+    - decoding algorithm, 234
+    - definition, 215
+    - encoder model, 219–222
+    - encoder-decoder model, 226
+    - extended construction, 237
+    - for NLP, 216
+    - for video processing, 238
+    - for vision, 238
+    - ImageGPT, 229
+    - LinFormer, 237
+    - long sequences, 227
+    - multi-head self-attention, 214
+    - multi-scale, 238
+    - multi-scale vision, 230
+    - Performer, 237
+    - positional encoding, 213, 236
+    - pyramid vision, 238
+    - scaled dot-product attention, 214
+    - SWin, 230, 238
+    - SWin V2, 238
+    - synthesizer, 235
+    - TFixup, 237
+    - ViT, 229
+- translation (automatic), 226
+- translation equivariance, 182
+- translation invariance, 182
+- transparency, 424–425
+    - functional, 425
+    - run, 425
+    - structural, 425
+- transport plan, 283
+- transpose, 442
+- transposed convolution, 172, 181
+- Tree-Parzen estimators, 136
+- triangular matrix, 445
+- TRPO, 397
+- truncation trick, 288
+- trust region policy optimization, 397
+
+- U-Net, 197, 205
+    - ++, 205
+    - 3D, 205
+    - segmentation results, 199
+- underfitting, 22
+- undirected edge, 241
+- univariate normal, 456
+- univariate regression, 61
+- universal approximation theorem, 29
+    - depth, 53
+    - width, 38
+- universality normalizing flows, 324
+- unpooling, 181
+- unraveling, 189
+- unsupervised learning, 7–11, 268–274
+    - model taxonomy, 268
+- upper triangular matrix, 445
+- upsample, 171
+
+- V-Net, 205
+- VAE, *see* variational autoencoder
+- valid convolution, 164
+- value, 208, 374
+- value alignment, 420–426
+    - inner alignment problem, 421
+    - outer alignment problem, 421
+    - principal agent problem, 421
+- value of action, 377
+- value of state, 377
+- value-free ideal of science, 431
+- vanishing gradient problem, 108
+    - in residual networks, 192
+- Vapnik-Chervonenkis dimension, 134
+- variable, 436
+- variance, 122, 454
+    - identity, 454
+- variational approximation, 335
+    - with normalizing flows, 320
+- variational autoencoder, 326–347
+    - adversarially learned inference, 345
+    - aggregated posterior, 340, 341
+    - applications, 343
+    - beta VAE, 342, 345
+    - combination with other models, 345
+    - conditional, 344
+    - decoder, 337
+    - disentanglement, 341
+    - encoder, 337
+    - estimating probability, 339
+    - factor VAE, 346
+    - generation, 340
+    - hierarchical model for posterior, 344
+    - holes in latent space, 345
+    - information preference problem, 345
+    - modifying likelihood term, 344
+    - normalizing flows, 344
+    - PixelVAE, 344
+    - posterior collapse, 345
+    - relation to EM algorithm, 346
+    - relation to other models, 344
+    - reparameterization trick, 338, 346
+    - resynthesis, 341
+    - total correlation VAE, 345
+- VC dimension, 134
+- vector, 436, 442
+    - dot product, 443
+    - norm, 442
+- VEEGAN, 300
+- VGG, 176
+- VGG loss, 292
+- vision transformer
+    - DaViT, 232
+    - ImageGPT, 229
+    - multi-scale, 230
+    - SWin, 230
+    - ViT, 229
+- visualizing activations:, 184
+- ViT, 229
+- von Mises distribution, 74
+
+- Wasserstein distance, 282
+    - between normals, 461
+- Wasserstein GAN, 280–285, 299
+- weaponization of AI, 13
+- weight, 36
+    - decay, 140, 155
+    - initialization, 107–111
+    - matrix, 49
+- Weisfeiler-Lehman graph isomorphism test, 264
+- WGAN-GP, 285
+- wide minima, 158
+- width efficiency, 53
+- width of neural network, 46
+- word classification, 221
+- word embedding, 218
+- WordPiece, 234
+
+- Xavier initialization, 113
+
+- YOGI, 93
+- YOLO, 177, 184
+
+- zero padding, 164
