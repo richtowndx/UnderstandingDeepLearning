@@ -1,2 +1,2 @@
-# UnderstandingDeepLearning
-Understanding Deep Learning. (Prince, Simon J.D.)
+# Understanding Deep Learning
+Understanding Deep Learning by Simon J.D. Prince
